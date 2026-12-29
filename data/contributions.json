@@ -1,5 +1,5 @@
 {
-  "total": 255,
+  "total": 256,
   "best_day": 19,
   "longest_streak": 17,
   "current_streak": 16,
@@ -531,8 +531,8 @@
     },
     {
       "date": "2026-12-28",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 1
     },
     {
       "date": "2025-12-30",
@@ -793,6 +793,11 @@
       "date": "2026-12-22",
       "level": 1,
       "count": 1
+    },
+    {
+      "date": "2026-12-29",
+      "level": 0,
+      "count": 0
     },
     {
       "date": "2025-12-31",
